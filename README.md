@@ -20,6 +20,10 @@ TIMIT is a standard speech corpus of American English with these properties:
 
 TIMIT is a licensed corpus from the Linguistic Data Consortium. The data is not included in this repository.
 
+TIMIT was a joint effort sponsored by DARPA: MIT, SRI and Texas Instruments designed the text, Texas Instruments recorded the speech, MIT transcribed it, and NIST maintained, verified and prepared it for release.
+
+Citation: Garofolo, J. S., Lamel, L. F., Fisher, W. M., Fiscus, J. G., Pallett, D. S., Dahlgren, N. L., and Zue, V. (1993). *TIMIT Acoustic-Phonetic Continuous Speech Corpus* (LDC93S1). Philadelphia: Linguistic Data Consortium.
+
 ## How I kept the evaluation honest
 
 - **Speaker-independent splits.** A model can memorize voices, so no speaker appears in more than one of train, validation and test. The notebooks assert this in code.
