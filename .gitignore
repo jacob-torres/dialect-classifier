@@ -1,0 +1,5 @@
+# TIMIT is licensed by the LDC and must not be committed
+data/
+
+# Jupyter
+.ipynb_checkpoints/
